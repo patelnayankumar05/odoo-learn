@@ -4,7 +4,7 @@ from odoo.exceptions import ValidationError
 class ResPartner(models.Model):
     _inherit = 'res.partner'
 
-    about_contact = fields.Html(string='About Contact')
+    about_contact = fields.Html(string='About Person')
     age = fields.Integer(string='Age')
 
     @api.constrains('age')
