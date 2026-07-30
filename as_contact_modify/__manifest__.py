@@ -9,9 +9,10 @@
     'support': 'support@atharvasystem.com',
     'website': 'https://www.atharvasystem.com/odoo-development',
     'license': 'OPL-1',
-    'depends': ['contacts'],
+    'depends': ['contacts', 'sale'],
     'data': [
         'views/res_partner_views.xml',
+        'views/sale_order_views.xml',
     ],
     'images': ['static/description/main.png'],
     'installable': True,
