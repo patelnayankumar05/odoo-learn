@@ -5,7 +5,7 @@ class ResPartner(models.Model):
     _inherit = 'res.partner'
 
     about_contact = fields.Html(string='About Person')
-    age = fields.Integer(string='Age')
+    age = fields.Integer(string='Person Age')
 
     @api.constrains('age')
     def _check_age(self):
