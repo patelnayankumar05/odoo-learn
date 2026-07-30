@@ -11,4 +11,4 @@ class ResPartner(models.Model):
     def _check_age(self):
         for partner in self:
             if partner.age and partner.age < 8:
-                raise ValidationError(_("Not a valid age"))
+                raise ValidationError(_("You are not eligible"))
